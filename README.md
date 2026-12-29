@@ -2,8 +2,6 @@
 
 I was born in Portugal and grew up around tech and video games. I went on to play professional gaming and did well with content creation, but I left both behind to chase a career where I could make the most of my skills.
 
-Today I run operations and build the software at **VIP Algarve Property**. It started with one annoying problem, the same properties getting booked twice. Now it's our own platform with its own AI agent.
-
 I'm passionate about maths, and the rise of AI gave me a new spark. No matter the problem, I'll make it work!
 
 ### Press a sticker
@@ -24,8 +22,6 @@ Each one opens a demo with sample data, so go ahead and break something.
 <td valign="top"><a href="https://leobaroni.com/#recantos/demo"><img src="assets/recantos.webp" width="104" alt="Camera sticker"></a><br><a href="https://leobaroni.com/#recantos/demo"><b>Recantos Algarve</b></a><br>The website, branding and staff dashboard for two villas that sleep fourteen each.</td>
 </tr>
 </table>
-
-WNTI was made with Connor Brown and Matteo De Francesco, and SCMA with Maria Teresa Silva and Margarida Rodrigues 🙌
 
 ### What I work with
 
