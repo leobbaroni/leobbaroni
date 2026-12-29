@@ -1,10 +1,9 @@
 <a href="https://leobaroni.com"><img src="assets/banner.svg" width="100%" alt="I build AI systems and apps around them. Try my projects at leobaroni.com"></a>
 
 I was born in Portugal and grew up around tech and video games. I went on to play professional gaming and did well with content creation, but I left both behind to chase a career where I could make the most of my skills.
-
 I'm passionate about maths, and the rise of AI gave me a new spark. No matter the problem, I'll make it work!
 
-### Press a sticker
+### Press a sticker!
 
 Each one opens a demo with sample data, so go ahead and break something.
 
@@ -27,6 +26,6 @@ Each one opens a demo with sample data, so go ahead and break something.
 
 **AI:** LLMs, RAG, AI agents, prompt engineering, LangChain, LangGraph, vector databases<br>**Code:** Python, SQL, NoSQL, Docker, Git<br>**Data:** analysis, optimisation, Power BI, Excel
 
-### Let's talk
+### Let's talk!
 
 [leobaroni.com](https://leobaroni.com) · [LinkedIn](https://www.linkedin.com/in/leobaroni/)
