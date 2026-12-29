@@ -12,16 +12,16 @@ Each one opens a demo with sample data, so go ahead and break something.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://leobaroni.com/#rentals"><img src="assets/rentals.webp" width="104" alt="Hotel key sticker"></a><br><a href="https://leobaroni.com/#rentals"><b>VIP Algarve Rentals</b></a><br>The app my team and I use at work. It started as a small tool and never stopped growing.</td>
-<td width="50%" valign="top"><a href="https://leobaroni.com/#wnti"><img src="assets/wnti.webp" width="104" alt="Knowledge cartridge sticker"></a><br><a href="https://leobaroni.com/#wnti"><b>WNTI Knowledge Assistant</b></a><br>Our master's thesis: an AI assistant for nuclear transport that shows its sources. I tested how far you can trust it.</td>
+<td width="50%" valign="top"><a href="https://leobaroni.com/#rentals/demo"><img src="assets/rentals.webp" width="104" alt="Hotel key sticker"></a><br><a href="https://leobaroni.com/#rentals/demo"><b>VIP Algarve Rentals</b></a><br>The app my team and I use at work. It started as a small tool and never stopped growing.</td>
+<td width="50%" valign="top"><a href="https://leobaroni.com/#wnti/demo"><img src="assets/wnti.webp" width="104" alt="Knowledge cartridge sticker"></a><br><a href="https://leobaroni.com/#wnti/demo"><b>WNTI Knowledge Assistant</b></a><br>Our master's thesis: an AI assistant for nuclear transport that shows its sources. I tested how far you can trust it.</td>
 </tr>
 <tr>
-<td valign="top"><a href="https://leobaroni.com/#scma"><img src="assets/scma.webp" width="104" alt="Calendar sticker"></a><br><a href="https://leobaroni.com/#scma"><b>SCMA Scheduler</b></a><br>Planning a month of care-team shifts by hand takes hours. We built a tool that does it in seconds.</td>
-<td valign="top"><a href="https://leobaroni.com/#sales"><img src="assets/sales.webp" width="104" alt="Algarve villa sticker"></a><br><a href="https://leobaroni.com/#sales"><b>VIP Algarve Sales</b></a><br>The sales side of the agency, from the first enquiry to the deed. Not live yet.</td>
+<td valign="top"><a href="https://leobaroni.com/#scma/demo"><img src="assets/scma.webp" width="104" alt="Calendar sticker"></a><br><a href="https://leobaroni.com/#scma/demo"><b>SCMA Scheduler</b></a><br>Planning a month of care-team shifts by hand takes hours. We built a tool that does it in seconds.</td>
+<td valign="top"><a href="https://leobaroni.com/#sales/demo"><img src="assets/sales.webp" width="104" alt="Algarve villa sticker"></a><br><a href="https://leobaroni.com/#sales/demo"><b>VIP Algarve Sales</b></a><br>The sales side of the agency, from the first enquiry to the deed. Not live yet.</td>
 </tr>
 <tr>
-<td valign="top"><a href="https://leobaroni.com/#lg"><img src="assets/lg.webp" width="104" alt="Music player sticker"></a><br><a href="https://leobaroni.com/#lg"><b>SoundCloud for LG</b></a><br>My 2019 TV could no longer run SoundCloud, so I built my own player for it.</td>
-<td valign="top"><a href="https://leobaroni.com/#recantos"><img src="assets/recantos.webp" width="104" alt="Camera sticker"></a><br><a href="https://leobaroni.com/#recantos"><b>Recantos Algarve</b></a><br>The website, branding and staff dashboard for two villas that sleep fourteen each.</td>
+<td valign="top"><a href="https://leobaroni.com/#lg/demo"><img src="assets/lg.webp" width="104" alt="Music player sticker"></a><br><a href="https://leobaroni.com/#lg/demo"><b>SoundCloud for LG</b></a><br>My 2019 TV could no longer run SoundCloud, so I built my own player for it.</td>
+<td valign="top"><a href="https://leobaroni.com/#recantos/demo"><img src="assets/recantos.webp" width="104" alt="Camera sticker"></a><br><a href="https://leobaroni.com/#recantos/demo"><b>Recantos Algarve</b></a><br>The website, branding and staff dashboard for two villas that sleep fourteen each.</td>
 </tr>
 </table>
 
